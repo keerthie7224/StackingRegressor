@@ -1,6 +1,8 @@
 streamlit
-numpy
-pandas
-matplotlib
 scikit-learn
-seaborn
+pandas
+numpy
+joblib
+xgboost
+lightgbm
+catboost
